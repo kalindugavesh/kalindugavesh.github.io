@@ -1,0 +1,9 @@
+# Local raw source notes/duplicates (kept out of public hosting)
+source-docs/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Portfolio of Kalindu Gavesh — Data Analyst, AI Researcher, AWS Cloud Builder, and Investor. Featuring published FIFA World Cup ML research, technical skills, and verified certifications.">
+  <meta name="author" content="Kalindu Gavesh">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:;">
+  <meta property="og:title" content="Kalindu Gavesh | Data Analyst &amp; AI Researcher">
+  <meta property="og:description" content="Data Analyst, AI Researcher, AWS Cloud Builder, and Equity Investor. Published FIFA World Cup ML research, skills, and verified certifications.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/kalindu-gavesh.jpeg">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <title>Kalindu Gavesh | Data Analyst &amp; AI Researcher</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Ambient Neural Canvas -->
+  <canvas id="bg-canvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a href="#home" class="brand" aria-label="Kalindu Gavesh Home">
+        <span class="brand-mark" aria-hidden="true">KG</span>
+        <span class="brand-text">Kalindu Gavesh</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links" role="menubar">
+        <li role="none"><a href="#home" class="nav-link active" data-section="home" role="menuitem">Home</a></li>
+        <li role="none"><a href="#skills" class="nav-link" data-section="skills" role="menuitem">Skills</a></li>
+        <li role="none"><a href="#research" class="nav-link" data-section="research" role="menuitem">Research</a></li>
+        <li role="none"><a href="#certificates" class="nav-link" data-section="certificates"
+            role="menuitem">Certificates</a></li>
+        <li role="none"><a href="#" class="nav-link nav-link-contact" id="contact-tab" role="menuitem">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle light or dark theme"
+          title="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+            </path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu"
+          aria-expanded="false" aria-controls="nav-links">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME / HERO SECTION -->
+    <section id="home" class="section hero-section" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>BSc. (Hons) Data Science &bull; Sabaragamuwa University of Sri Lanka</span>
+          </div>
+
+          <h1 id="hero-title" class="hero-title">
+            Hi, I&rsquo;m <span class="gradient-text">Kalindu Gavesh</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Data Analyst &bull; AI Researcher &bull; AWS Cloud Builder &bull; Equity Investor
+          </p>
+
+          <p class="hero-bio">
+            I transform complex datasets into actionable intelligence across machine learning,
+            cloud architecture, and financial markets. Published researcher in predictive sports
+            analytics and public shareholder in leading Sri Lankan enterprises including
+            <strong>Vallibel One</strong>, <strong>Pan Asia Bank</strong>, <strong>Overseas Realty</strong>,
+            and <strong>Aitken Spence</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#research" class="btn btn-primary">
+              <span>Explore My Research</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-secondary" id="hero-contact-btn">
+              <span>Hire Me</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </button>
+          </div>
+
+          <div class="hero-metrics" aria-label="Key highlights">
+            <div class="metric-item">
+              <span class="metric-value">1</span>
+              <span class="metric-label">Published Research Papers</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">5+</span>
+              <span class="metric-label">Verified Certificates</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">25+</span>
+              <span class="metric-label">Technical Skills</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <div class="portrait-glow" aria-hidden="true"></div>
+            <img src="assets/images/kalindu-gavesh.jpeg" alt="Portrait of Kalindu Gavesh" class="portrait-img" width="480"
+              height="560" loading="eager" decoding="async">
+            <div class="portrait-badge portrait-badge-top">
+              <span class="badge-mono">LOC</span>
+              <span>Anuradhapura, Sri Lanka</span>
+            </div>
+            <div class="portrait-badge portrait-badge-bottom">
+              <span class="badge-mono">AI &amp; ML</span>
+              <span>Published Author</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education Strip -->
+      <div class="container education-strip reveal">
+        <div class="edu-card">
+          <span class="edu-year">2026 &ndash; Present</span>
+          <h3>Sabaragamuwa University of Sri Lanka</h3>
+          <p>BSc. Honours in Data Science &mdash; Mathematical Statistics, Probability, ML &amp; AI</p>
+        </div>
+        <div class="edu-card">
+          <span class="edu-year">2022 &ndash; 2024</span>
+          <h3>Anuradhapura Central College</h3>
+          <p>G.C.E. A/L &mdash; Combined Mathematics, Physics &amp; ICT</p>
+        </div>
+        <div class="edu-card">
+          <span class="edu-year">2016 &ndash; 2022</span>
+          <h3>Walisingha Harischandra College</h3>
+          <p>Ordinary Level</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Capabilities</span>
+          <h2 id="skills-title" class="section-title">Technical &amp; Analytical Skills</h2>
+          <p class="section-desc">
+            A multidisciplinary toolkit spanning cloud infrastructure on AWS, statistical machine learning,
+            software engineering, and quantitative investment analysis.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All
+            Skills</button>
+          <button type="button" class="filter-btn" data-filter="cloud" role="tab" aria-selected="false">Cloud &amp;
+            AWS</button>
+          <button type="button" class="filter-btn" data-filter="ml" role="tab" aria-selected="false">Data Science &amp;
+            ML</button>
+          <button type="button" class="filter-btn" data-filter="dev" role="tab" aria-selected="false">Software &amp;
+            Web</button>
+          <button type="button" class="filter-btn" data-filter="domain" role="tab" aria-selected="false">Finance &amp;
+            Creative</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Cloud & AWS -->
+          <article class="skill-card reveal" data-category="cloud">
+            <div class="skill-card-head">
+              <div class="skill-icon skill-icon-cloud" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Cloud &amp; AWS Architecture</h3>
+                <span class="skill-count">10 Core Competencies</span>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="tag tag-featured">Amazon Web Services (AWS)</span>
+              <span class="tag">Amazon EC2</span>
+              <span class="tag">Amazon S3</span>
+              <span class="tag">Amazon RDS</span>
+              <span class="tag">AWS IAM</span>
+              <span class="tag">AWS Lambda</span>
+              <span class="tag">Amazon ECS</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Cloud Computing</span>
+              <span class="tag">Cloud Applications</span>
+            </div>
+          </article>
+
+          <!-- Data Science & ML -->
+          <article class="skill-card reveal" data-category="ml">
+            <div class="skill-card-head">
+              <div class="skill-icon skill-icon-ml" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83">
+                  </path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <h3>Data Science &amp; Machine Learning</h3>
+                <span class="skill-count">10 Core Competencies</span>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="tag tag-featured">Python</span>
+              <span class="tag tag-featured">Scikit-Learn</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">Matplotlib</span>
+              <span class="tag">Data Manipulation</span>
+              <span class="tag">Data Visualization</span>
+              <span class="tag">Data Analysis</span>
+              <span class="tag">Numerical Computing</span>
+              <span class="tag">Web Scraping</span>
+            </div>
+          </article>
+
+          <!-- Software & Web -->
+          <article class="skill-card reveal" data-category="dev">
+            <div class="skill-card-head">
+              <div class="skill-icon skill-icon-dev" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3>Software &amp; Web Engineering</h3>
+                <span class="skill-count">9 Core Competencies</span>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="tag tag-featured">Object-Oriented Programming</span>
+              <span class="tag">Software Development</span>
+              <span class="tag">Database Integration</span>
+              <span class="tag">Python GUI (Tkinter)</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">Programming Fundamentals</span>
+            </div>
+          </article>
+
+          <!-- Finance, Strategy & Arts -->
+          <article class="skill-card reveal" data-category="domain">
+            <div class="skill-card-head">
+              <div class="skill-icon skill-icon-domain" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                  <polyline points="17 6 23 6 23 12"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3>Analytics, Investing &amp; Music</h3>
+                <span class="skill-count">6 Core Competencies</span>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="tag tag-featured">Data-Driven Decision Making</span>
+              <span class="tag">Equity Investments</span>
+              <span class="tag">Company Analysis</span>
+              <span class="tag">Critical Thinking</span>
+              <span class="tag">Problem Solving</span>
+              <span class="tag">Violin Visharad &amp; Creativity</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH SECTION -->
+    <section id="research" class="section section-alt" aria-labelledby="research-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Published Research</span>
+          <h2 id="research-title" class="section-title">Machine Learning Research Spotlight</h2>
+          <p class="section-desc">
+            Peer-archived research investigating ensemble learning, dynamic feature engineering,
+            and class-imbalance optimization for international football match forecasting.
+          </p>
+        </div>
+
+        <article class="research-showcase reveal">
+          <div class="research-main">
+            <div class="research-badges">
+              <span class="pill-doi">DOI: 10.5281/zenodo.20524654</span>
+              <span class="pill-tag">Machine Learning</span>
+              <span class="pill-tag">Sports Analytics</span>
+            </div>
+
+            <h3 class="research-paper-title">
+              Predictive Analysis of FIFA World Cup Using Machine Learning
+            </h3>
+
+            <p class="research-authors">
+              <strong>Authors:</strong> R.M.K.G.M. Rathnayake (Kalindu Gavesh) &amp; R.I.B.J.S. Rathnamalala
+            </p>
+
+            <p class="research-abstract">
+              Proposed an end-to-end machine learning framework to forecast FIFA World Cup match
+              outcomes (Win, Loss, Draw) across <strong>383 historical matches (2002&ndash;2022)</strong>.
+              Engineered 16 domain-specific features including rolling 5-match recent form,
+              head-to-head win percentages from international records since 1872, FIFA rankings,
+              star/Top-100 player counts, and goalkeeper rankings. Hyperparameter tuning with
+              balanced class weights addressed draw-class imbalance, with the tuned
+              <strong>Random Forest (500 trees, max depth 5)</strong> outperforming Logistic Regression
+              with an <strong>AUC of 0.7830</strong>.
+            </p>
+
+            <div class="research-actions">
+              <a href="https://doi.org/10.5281/zenodo.20524654" class="btn btn-primary" target="_blank"
+                rel="noopener noreferrer">
+                <span>View Publication on Zenodo</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"></path>
+                </svg>
+              </a>
+
+              <button type="button" class="btn btn-ghost" id="copy-citation-btn">
+                <span>Copy Citation</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Interactive Model Comparison Panel -->
+          <aside class="research-panel" aria-label="Interactive model benchmark comparison">
+            <div class="panel-header">
+              <h4>Model Benchmarks</h4>
+              <div class="model-toggle" role="tablist" aria-label="Select model results">
+                <button type="button" class="model-btn active" data-model="rf" role="tab" aria-selected="true">Tuned
+                  RF</button>
+                <button type="button" class="model-btn" data-model="lr" role="tab" aria-selected="false">Tuned
+                  LR</button>
+              </div>
+            </div>
+
+            <div class="benchmark-bars" id="benchmark-bars">
+              <div class="bar-row">
+                <div class="bar-meta"><span>ROC-AUC Score</span><strong id="val-auc">0.7830</strong></div>
+                <div class="bar-track">
+                  <div class="bar-fill bar-fill-accent" id="bar-auc"></div>
+                </div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-meta"><span>Precision</span><strong id="val-precision">0.6952</strong></div>
+                <div class="bar-track">
+                  <div class="bar-fill" id="bar-precision"></div>
+                </div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-meta"><span>Weighted F1-Score</span><strong id="val-f1">0.6785</strong></div>
+                <div class="bar-track">
+                  <div class="bar-fill" id="bar-f1"></div>
+                </div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-meta"><span>Recall / Accuracy</span><strong id="val-recall">0.6696</strong></div>
+                <div class="bar-track">
+                  <div class="bar-fill" id="bar-recall"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="feature-importance">
+              <h5>Top Random Forest Predictors</h5>
+              <ul class="fi-list">
+                <li>
+                  <span>Head-to-Head Win %</span>
+                  <code>0.181</code>
+                </li>
+                <li>
+                  <span>Opponent Goalkeeper Rank</span>
+                  <code>0.129</code>
+                </li>
+                <li>
+                  <span>Team Goalkeeper Rank</span>
+                  <code>0.128</code>
+                </li>
+                <li>
+                  <span>Opponent FIFA Rank</span>
+                  <code>0.118</code>
+                </li>
+              </ul>
+            </div>
+          </aside>
+        </article>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES SECTION -->
+    <section id="certificates" class="section" aria-labelledby="certificates-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Credentials</span>
+          <h2 id="certificates-title" class="section-title">Verified Certifications</h2>
+          <p class="section-desc">
+            Industry-recognized certifications in Python, Data Science, AI, and Amazon Web Services.
+            Click any card to view the official certificate PDF or verify online.
+          </p>
+        </div>
+
+        <div class="cert-grid">
+          <!-- Cert 1: IBM Coursera -->
+          <article class="cert-card reveal">
+            <div class="cert-top">
+              <span class="cert-issuer cert-issuer-ibm">IBM &bull; Coursera</span>
+              <span class="cert-date">Jun 2026</span>
+            </div>
+            <h3>Python for Data Science, AI &amp; Development</h3>
+            <p class="cert-meta">Authorized by IBM &bull; ID: <code>804BVDHOPLOJ</code></p>
+            <div class="cert-actions">
+              <a href="assets/certificates/ibm-coursera-python-data-science-ai.pdf" class="cert-link" target="_blank"
+                rel="noopener noreferrer">View PDF</a>
+              <a href="https://coursera.org/verify/804BVDHOPLOJ" class="cert-link cert-link-verify" target="_blank"
+                rel="noopener noreferrer">Verify &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Cert 2: AWS Outstanding Achievement -->
+          <article class="cert-card reveal">
+            <div class="cert-top">
+              <span class="cert-issuer cert-issuer-aws">AWS Student Builder</span>
+              <span class="cert-date">Sep 2026</span>
+            </div>
+            <h3>Outstanding Achievement &mdash; AWS Student Builder Group</h3>
+            <p class="cert-meta">Sabaragamuwa University of Sri Lanka &bull; ID: <code>AWS-2026-S01-035</code></p>
+            <div class="cert-actions">
+              <a href="assets/certificates/aws-student-builder-achievement.pdf" class="cert-link" target="_blank" rel="noopener noreferrer">View PDF</a>
+            </div>
+          </article>
+
+          <!-- Cert 3: AWS Designing First Application -->
+          <article class="cert-card reveal">
+            <div class="cert-top">
+              <span class="cert-issuer cert-issuer-aws">AWS Student Builder</span>
+              <span class="cert-date">Oct 2026</span>
+            </div>
+            <h3>Designing Your First Application on AWS</h3>
+            <p class="cert-meta">Sabaragamuwa University of Sri Lanka &bull; ID: <code>AWS-2026-S02-071</code></p>
+            <div class="cert-actions">
+              <a href="assets/certificates/aws-first-application.pdf" class="cert-link" target="_blank" rel="noopener noreferrer">View PDF</a>
+            </div>
+          </article>
+
+          <!-- Cert 4: Udemy Python for Everyone -->
+          <article class="cert-card reveal">
+            <div class="cert-top">
+              <span class="cert-issuer cert-issuer-udemy">Udemy &bull; CodePRO LK</span>
+              <span class="cert-date">Dec 2025</span>
+            </div>
+            <h3>Python for Everyone (17.5 Hours)</h3>
+            <p class="cert-meta">Comprehensive Python, OOP, GUI &amp; Data Libraries</p>
+            <div class="cert-actions">
+              <a href="assets/certificates/udemy-python-for-everyone.pdf" class="cert-link" target="_blank"
+                rel="noopener noreferrer">View PDF</a>
+              <a href="https://ude.my/UC-411bd1ce-ef61-4d51-bce3-d76d3d3b348a" class="cert-link cert-link-verify"
+                target="_blank" rel="noopener noreferrer">Verify &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Cert 5: University of Moratuwa -->
+          <article class="cert-card reveal">
+            <div class="cert-top">
+              <span class="cert-issuer cert-issuer-uom">University of Moratuwa</span>
+              <span class="cert-date">Sep 2022</span>
+            </div>
+            <h3>Python for Beginners &mdash; E-Certificate</h3>
+            <p class="cert-meta">Dept. of Computer Science &amp; Engineering, CODL &bull; Code: <code>SsEX0eV9cD</code>
+            </p>
+            <div class="cert-actions">
+              <a href="assets/certificates/uom-python-for-beginners.pdf" class="cert-link" target="_blank"
+                rel="noopener noreferrer">View PDF</a>
+              <a href="https://open.uom.lk/verify" class="cert-link cert-link-verify" target="_blank"
+                rel="noopener noreferrer">Verify &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HIRE ME / CONTACT CTA BANNER -->
+    <section class="hire-cta-section" aria-labelledby="hire-title">
+      <div class="container">
+        <div class="hire-banner reveal">
+          <div class="hire-banner-text">
+            <span class="section-eyebrow">Available for Opportunities</span>
+            <h2 id="hire-title" class="hire-title">Let&rsquo;s build something impactful together.</h2>
+            <p class="hire-desc">
+              Open to data science research collaborations, machine learning projects, and AWS cloud roles.
+            </p>
+          </div>
+
+          <div class="hire-banner-actions">
+            <div class="hire-cta-buttons">
+              <button type="button" class="btn btn-primary" id="hire-me-btn">
+                <span>Hire Me</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </button>
+              <button type="button" class="btn btn-secondary" id="copy-email-btn">
+                <span>Copy Email</span>
+              </button>
+            </div>
+
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/kalindu-gavesh-rathnayake" class="social-pill" target="_blank"
+                rel="noopener noreferrer">
+                <span>LinkedIn</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"></path>
+                </svg>
+              </a>
+              <a href="https://github.com/kalindugavesh" class="social-pill" target="_blank" rel="noopener noreferrer">
+                <span>GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"></path>
+                </svg>
+              </a>
+              <a href="https://doi.org/10.5281/zenodo.20524654" class="social-pill" target="_blank"
+                rel="noopener noreferrer">
+                <span>Zenodo DOI</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Kalindu Gavesh.
+      </p>
+      <a href="#home" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>
