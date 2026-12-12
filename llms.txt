@@ -2,41 +2,33 @@
 
 > Official portfolio of Kalindu Gavesh (R.M.K.G.M. Rathnayake) — Sri Lankan Data Analyst, AI Researcher, AWS Cloud Builder, and Equity Investor pursuing a BSc. Honours in Data Science at Sabaragamuwa University of Sri Lanka.
 
-## Overview
-- **Full Name:** Kalindu Gavesh (R.M.K.G.M. Rathnayake)
-- **Role:** Data Analyst, AI Researcher, AWS Cloud Builder, Equity Investor
-- **Location:** Anuradhapura, North Central Province, Sri Lanka
-- **Official Website:** https://kalindugavesh.github.io/
+Kalindu Gavesh is based in Anuradhapura, North Central Province, Sri Lanka. His academic and technical focus spans Mathematical Statistics, Probability, Machine Learning, Artificial Intelligence, Python, Scikit-Learn, Amazon Web Services (AWS), predictive sports analytics, and equity investing (public shareholder in Vallibel One, Pan Asia Bank, Overseas Realty, and Aitken Spence). He previously attended Anuradhapura Central College (G.C.E. A/L in Combined Mathematics, Physics & ICT, 2022–2024) and Walisingha Harischandra College (G.C.E. O/L, 2016–2022).
 
-## Education
-- **Sabaragamuwa University of Sri Lanka (2026–Present):** BSc. Honours in Data Science — Mathematical Statistics, Probability, Machine Learning, and Artificial Intelligence.
-- **Anuradhapura Central College (2022–2024):** G.C.E. Advanced Level — Combined Mathematics, Physics, and ICT.
-- **Walisingha Harischandra College (2016–2022):** G.C.E. Ordinary Level.
+## Portfolio Pages
+
+- [Home & Overview](https://kalindugavesh.github.io/): Main portfolio page introducing Kalindu Gavesh, education timeline, and key highlights.
+- [Technical & Analytical Skills](https://kalindugavesh.github.io/#skills): Competencies across Cloud & AWS (EC2, S3, RDS, IAM, Lambda, ECS), Data Science & ML (Python, Scikit-Learn, Pandas, NumPy, Matplotlib), Software & Web Engineering, and Finance.
+- [Published Research](https://kalindugavesh.github.io/#research): Machine learning research spotlight and interactive Random Forest vs. Logistic Regression benchmarks.
+- [Verified Certifications](https://kalindugavesh.github.io/#certificates): Industry-recognized credentials from IBM, AWS Student Builder Group, Udemy, and University of Moratuwa.
+- [About & Quick Facts](https://kalindugavesh.github.io/#about): Concise biography and frequently asked questions about Kalindu Gavesh.
 
 ## Published Research
-- **Title:** Predictive Analysis of FIFA World Cup Using Machine Learning
-- **Authors:** R.M.K.G.M. Rathnayake (Kalindu Gavesh) & R.I.B.J.S. Rathnamalala
-- **DOI:** https://doi.org/10.5281/zenodo.20524654
-- **Summary:** End-to-end machine learning framework forecasting FIFA World Cup outcomes across 383 historical matches (2002–2022) using 16 engineered features. Tuned Random Forest (500 trees, max depth 5) outperformed Logistic Regression with an ROC-AUC of 0.7830, Precision of 0.6952, Weighted F1-Score of 0.6785, and Recall/Accuracy of 0.6696.
+
+- [Predictive Analysis of FIFA World Cup Using Machine Learning (Zenodo DOI)](https://doi.org/10.5281/zenodo.20524654): Co-authored by R.M.K.G.M. Rathnayake (Kalindu Gavesh) and R.I.B.J.S. Rathnamalala (2026). Forecasts FIFA World Cup outcomes across 383 historical matches (2002–2022) with 16 engineered features; tuned Random Forest achieved an ROC-AUC of 0.7830.
 
 ## Verified Certifications
-- **Python for Data Science, AI & Development** — IBM via Coursera (Jun 2026) — https://coursera.org/verify/804BVDHOPLOJ
-- **Outstanding Achievement — AWS Student Builder Group** — Sabaragamuwa University of Sri Lanka (Sep 2026, ID: AWS-2026-S01-035)
-- **Designing Your First Application on AWS** — Sabaragamuwa University of Sri Lanka (Oct 2026, ID: AWS-2026-S02-071)
-- **Python for Everyone (17.5 Hours)** — Udemy / CodePRO LK (Dec 2025) — https://ude.my/UC-411bd1ce-ef61-4d51-bce3-d76d3d3b348a
-- **Python for Beginners — E-Certificate** — University of Moratuwa, CODL (Sep 2022, Code: SsEX0eV9cD) — https://open.uom.lk/verify
 
-## Core Technical Skills
-- **Cloud & AWS:** Amazon Web Services (AWS), EC2, S3, RDS, IAM, Lambda, ECS, MySQL, Cloud Computing
-- **Data Science & ML:** Python, Scikit-Learn, Pandas, NumPy, Matplotlib, Data Analysis, Data Visualization, Web Scraping
-- **Software & Web:** Object-Oriented Programming, Python GUI (Tkinter), HTML5, CSS3, Git, GitHub
-- **Finance & Investing:** Equity Investments, Company Analysis (public shareholder in Vallibel One, Pan Asia Bank, Overseas Realty, and Aitken Spence)
+- [Python for Data Science, AI & Development — IBM / Coursera](https://coursera.org/verify/804BVDHOPLOJ): Verified Coursera credential (Jun 2026, ID: 804BVDHOPLOJ) — [Certificate PDF](https://kalindugavesh.github.io/assets/certificates/ibm-coursera-python-data-science-ai.pdf).
+- [Outstanding Achievement — AWS Student Builder Group](https://kalindugavesh.github.io/assets/certificates/aws-student-builder-achievement.pdf): Sabaragamuwa University of Sri Lanka (Sep 2026, ID: AWS-2026-S01-035).
+- [Designing Your First Application on AWS](https://kalindugavesh.github.io/assets/certificates/aws-first-application.pdf): AWS Student Builder Group, Sabaragamuwa University of Sri Lanka (Oct 2026, ID: AWS-2026-S02-071).
+- [Python for Everyone — Udemy / CodePRO LK](https://ude.my/UC-411bd1ce-ef61-4d51-bce3-d76d3d3b348a): 17.5-hour Python, OOP, GUI & Data Libraries credential (Dec 2025) — [Certificate PDF](https://kalindugavesh.github.io/assets/certificates/udemy-python-for-everyone.pdf).
+- [Python for Beginners — University of Moratuwa](https://open.uom.lk/verify): Dept. of Computer Science & Engineering, CODL (Sep 2022, Code: SsEX0eV9cD) — [Certificate PDF](https://kalindugavesh.github.io/assets/certificates/uom-python-for-beginners.pdf).
 
 ## Official Profiles
-- Website: https://kalindugavesh.github.io/
-- LinkedIn: https://www.linkedin.com/in/kalindu-gavesh-rathnayake
-- GitHub: https://github.com/kalindugavesh
-- Kaggle: https://www.kaggle.com/kalindugavesh
-- YouTube: https://www.youtube.com/@kalindugavesh
-- X (Twitter): https://x.com/Kalindu_Gavesh
-- Zenodo Publication: https://doi.org/10.5281/zenodo.20524654
+
+- [Official Website](https://kalindugavesh.github.io/): Primary portfolio and research hub.
+- [LinkedIn](https://www.linkedin.com/in/kalindu-gavesh-rathnayake): Professional profile for Kalindu Gavesh Rathnayake.
+- [GitHub](https://github.com/kalindugavesh): Open-source repositories and portfolio source code.
+- [Kaggle](https://www.kaggle.com/kalindugavesh): Data science notebooks and machine learning profile.
+- [YouTube](https://www.youtube.com/@kalindugavesh): Official YouTube channel (@kalindugavesh).
+- [X (Twitter)](https://x.com/Kalindu_Gavesh): Public updates and posts (@Kalindu_Gavesh).
