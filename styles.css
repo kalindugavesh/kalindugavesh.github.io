@@ -131,6 +131,31 @@ textarea {
   opacity: 0.55;
 }
 
+/* December Snowfall */
+.snow-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 90;
+  pointer-events: none;
+  display: none;
+}
+
+.snow-canvas.active {
+  display: block;
+}
+
+.snow-toggle[hidden] {
+  display: none;
+}
+
+.snow-toggle[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 14%, var(--surface));
+}
+
 /* Layout */
 .container {
   width: min(1160px, 92%);
@@ -1307,7 +1332,8 @@ textarea {
     transition: none;
   }
 
-  .bg-canvas {
-    display: none;
+  .bg-canvas,
+  .snow-canvas {
+    display: none !important;
   }
 }

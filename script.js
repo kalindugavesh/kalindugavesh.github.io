@@ -338,10 +338,141 @@
   }
 
   /* ------------------------------------------------------------
-     10. Initialize on DOM Ready
+     10. December Snowfall Effect (auto-on in December, toggleable)
+     ------------------------------------------------------------ */
+  function initSnowfall() {
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const canvas = document.getElementById('snow-canvas');
+    const toggle = document.getElementById('snow-toggle');
+    if (prefersReduced || !canvas || !toggle) return;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    // Only offered during December (month index 11)
+    if (new Date().getMonth() !== 11) return;
+    toggle.hidden = false;
+
+    const STORAGE_KEY = 'kg-portfolio-snow';
+    let enabled = true;
+    try {
+      enabled = localStorage.getItem(STORAGE_KEY) !== 'off';
+    } catch {
+      // Default to enabled
+    }
+
+    let width = 0;
+    let height = 0;
+    let rafId = null;
+    let flakes = [];
+    let wind = 0;
+    let tick = 0;
+
+    function flakeCount() {
+      return Math.min(140, Math.round((window.innerWidth * window.innerHeight) / 11000));
+    }
+
+    function makeFlake(randomY) {
+      return {
+        x: Math.random() * width,
+        y: randomY ? Math.random() * height : -10,
+        r: Math.random() * 2.6 + 0.8,
+        speed: Math.random() * 0.9 + 0.5,
+        drift: Math.random() * Math.PI * 2,
+        sway: Math.random() * 0.8 + 0.2,
+        alpha: Math.random() * 0.5 + 0.4
+      };
+    }
+
+    function resize() {
+      width = canvas.width = window.innerWidth;
+      height = canvas.height = window.innerHeight;
+      const target = flakeCount();
+      while (flakes.length < target) flakes.push(makeFlake(true));
+      if (flakes.length > target) flakes.length = target;
+    }
+
+    function frame() {
+      ctx.clearRect(0, 0, width, height);
+      tick += 0.01;
+      wind = Math.sin(tick * 0.6) * 0.5;
+      const isLight = rootEl.getAttribute('data-theme') === 'light';
+      const rgb = isLight ? '100, 160, 220' : '255, 255, 255';
+
+      for (let i = 0; i < flakes.length; i += 1) {
+        const f = flakes[i];
+        f.y += f.speed;
+        f.drift += 0.02;
+        f.x += Math.sin(f.drift) * f.sway + wind;
+
+        if (f.y > height + 10 || f.x < -20 || f.x > width + 20) {
+          flakes[i] = makeFlake(false);
+          if (f.y <= height + 10) flakes[i].y = Math.random() * height;
+          continue;
+        }
+
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(${rgb}, ${f.alpha})`;
+        ctx.fill();
+      }
+      rafId = window.requestAnimationFrame(frame);
+    }
+
+    function start() {
+      resize();
+      canvas.classList.add('active');
+      if (rafId === null) rafId = window.requestAnimationFrame(frame);
+    }
+
+    function stop() {
+      if (rafId !== null) window.cancelAnimationFrame(rafId);
+      rafId = null;
+      ctx.clearRect(0, 0, width, height);
+      canvas.classList.remove('active');
+    }
+
+    function setEnabled(value, persist) {
+      enabled = value;
+      toggle.setAttribute('aria-pressed', String(value));
+      if (value) start();
+      else stop();
+      if (persist) {
+        try {
+          localStorage.setItem(STORAGE_KEY, value ? 'on' : 'off');
+        } catch {
+          // Ignore storage errors
+        }
+      }
+    }
+
+    window.addEventListener('resize', () => {
+      if (enabled) resize();
+    }, { passive: true });
+
+    document.addEventListener('visibilitychange', () => {
+      if (!enabled) return;
+      if (document.hidden) {
+        if (rafId !== null) window.cancelAnimationFrame(rafId);
+        rafId = null;
+      } else if (rafId === null) {
+        rafId = window.requestAnimationFrame(frame);
+      }
+    });
+
+    toggle.addEventListener('click', () => {
+      setEnabled(!enabled, true);
+      showToast(enabled ? 'Snowfall on \u2744' : 'Snowfall off');
+    });
+
+    setEnabled(enabled, false);
+  }
+
+  /* ------------------------------------------------------------
+     11. Initialize on DOM Ready
      ------------------------------------------------------------ */
   renderBenchmarks('rf');
   initAmbientCanvas();
+  initSnowfall();
 
   const yearEl = document.getElementById('current-year');
   if (yearEl) {
