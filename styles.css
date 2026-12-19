@@ -146,14 +146,68 @@ textarea {
   display: block;
 }
 
-.snow-toggle[hidden] {
+/* Merry Christmas first-visit splash */
+.xmas-splash {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 1.5rem;
+  background: radial-gradient(circle at 50% 40%, #12335c, #0b192c 70%);
+  opacity: 1;
+  transition: opacity 700ms ease, visibility 700ms ease;
+}
+
+.xmas-splash[hidden] {
   display: none;
 }
 
-.snow-toggle[aria-pressed="true"] {
-  border-color: var(--accent);
-  color: var(--accent);
-  background: color-mix(in srgb, var(--accent) 14%, var(--surface));
+.xmas-splash.is-leaving {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.xmas-splash-inner {
+  animation: xmas-pop 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.xmas-emoji {
+  display: block;
+  font-size: clamp(3rem, 10vw, 4.5rem);
+  margin-bottom: 0.5rem;
+}
+
+.xmas-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 7vw, 4rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.6rem;
+  color: #f0f9ff;
+  background: linear-gradient(120deg, #fecaca, #f0f9ff 45%, #bbf7d0);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.xmas-sub {
+  margin: 0;
+  font-size: clamp(0.95rem, 2.4vw, 1.15rem);
+  color: #bae6fd;
+}
+
+@keyframes xmas-pop {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 /* Layout */
@@ -1333,7 +1387,8 @@ textarea {
   }
 
   .bg-canvas,
-  .snow-canvas {
+  .snow-canvas,
+  .xmas-splash {
     display: none !important;
   }
 }

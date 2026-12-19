@@ -338,27 +338,17 @@
   }
 
   /* ------------------------------------------------------------
-     10. December Snowfall Effect (auto-on in December, toggleable)
+     19. December Snowfall Effect (automatic, December only)
      ------------------------------------------------------------ */
   function initSnowfall() {
     const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const canvas = document.getElementById('snow-canvas');
-    const toggle = document.getElementById('snow-toggle');
-    if (prefersReduced || !canvas || !toggle) return;
+    if (prefersReduced || !canvas) return;
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
-    // Only offered during December (month index 11)
+    // Only runs during December (month index 11)
     if (new Date().getMonth() !== 11) return;
-    toggle.hidden = false;
-
-    const STORAGE_KEY = 'kg-portfolio-snow';
-    let enabled = true;
-    try {
-      enabled = localStorage.getItem(STORAGE_KEY) !== 'off';
-    } catch {
-      // Default to enabled
-    }
 
     let width = 0;
     let height = 0;
@@ -424,33 +414,9 @@
       if (rafId === null) rafId = window.requestAnimationFrame(frame);
     }
 
-    function stop() {
-      if (rafId !== null) window.cancelAnimationFrame(rafId);
-      rafId = null;
-      ctx.clearRect(0, 0, width, height);
-      canvas.classList.remove('active');
-    }
-
-    function setEnabled(value, persist) {
-      enabled = value;
-      toggle.setAttribute('aria-pressed', String(value));
-      if (value) start();
-      else stop();
-      if (persist) {
-        try {
-          localStorage.setItem(STORAGE_KEY, value ? 'on' : 'off');
-        } catch {
-          // Ignore storage errors
-        }
-      }
-    }
-
-    window.addEventListener('resize', () => {
-      if (enabled) resize();
-    }, { passive: true });
+    window.addEventListener('resize', resize, { passive: true });
 
     document.addEventListener('visibilitychange', () => {
-      if (!enabled) return;
       if (document.hidden) {
         if (rafId !== null) window.cancelAnimationFrame(rafId);
         rafId = null;
@@ -459,20 +425,51 @@
       }
     });
 
-    toggle.addEventListener('click', () => {
-      setEnabled(!enabled, true);
-      showToast(enabled ? 'Snowfall on \u2744' : 'Snowfall off');
-    });
-
-    setEnabled(enabled, false);
+    start();
   }
 
   /* ------------------------------------------------------------
-     11. Initialize on DOM Ready
+     11. Merry Christmas Greeting (December, first visit only)
+     ------------------------------------------------------------ */
+  function initChristmasSplash() {
+    const splash = document.getElementById('xmas-splash');
+    if (!splash) return;
+    if (new Date().getMonth() !== 11) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    const SEEN_KEY = 'kg-portfolio-xmas-seen';
+    try {
+      if (localStorage.getItem(SEEN_KEY) === '1') return;
+      localStorage.setItem(SEEN_KEY, '1');
+    } catch {
+      // Storage unavailable: still show once for this page load
+    }
+
+    splash.hidden = false;
+    document.body.style.overflow = 'hidden';
+
+    let closed = false;
+    function closeSplash() {
+      if (closed) return;
+      closed = true;
+      splash.classList.add('is-leaving');
+      document.body.style.overflow = '';
+      setTimeout(() => {
+        splash.remove();
+      }, 800);
+    }
+
+    splash.addEventListener('click', closeSplash);
+    setTimeout(closeSplash, 3200);
+  }
+
+  /* ------------------------------------------------------------
+     12. Initialize on DOM Ready
      ------------------------------------------------------------ */
   renderBenchmarks('rf');
   initAmbientCanvas();
   initSnowfall();
+  initChristmasSplash();
 
   const yearEl = document.getElementById('current-year');
   if (yearEl) {
